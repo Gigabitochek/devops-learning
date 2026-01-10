@@ -1,0 +1,9 @@
+services:
+  nginx:
+    image: nginx:latest
+    container_name: nginx-test
+    ports:
+      - "8080:80"
+    volumes:
+      - /home/coocan/sites/nginx1:/usr/share/nginx/html:ro
+    restart: unless-stopped
